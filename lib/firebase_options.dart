@@ -59,4 +59,5 @@ class DefaultFirebaseOptions {
     projectId: 'chatboards-1828b',
     storageBucket: 'chatboards-1828b.firebasestorage.app',
   );
+
 }
