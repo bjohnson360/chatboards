@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "704178293910",
+    "project_id": "chatboards-1828b",
+    "storage_bucket": "chatboards-1828b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704178293910:android:2fdd0190d2c70537c686b7",
+        "android_client_info": {
+          "package_name": "com.example.chatboards"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYbmvdZmrHQaPipdAPGM8vF5ztVQuGBC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
